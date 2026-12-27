@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "source_archive_sha256": "74072351b69783062576e26ad6bdf7eb7967d6c79235d436285f14b3a3c45df4",
+  "note": "Reference colors transcribed visually; #02 ice-blue is approximate. No images included. Names proposed.",
+  "entries": [
+    {
+      "id": "theme-01",
+      "name": "Tomato Grape",
+      "name_ar": "طماطم وعنب",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.26 (1).jpeg",
+      "reference_sha256": "a2f5c52c1705eea410f80de5dfbd258df40fc5a27db6c6cd9f42cad505760794",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F37B5E",
+        "#511827"
+      ]
+    },
+    {
+      "id": "theme-02",
+      "name": "Heather Ice",
+      "name_ar": "خزامى وجليد",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.26.jpeg",
+      "reference_sha256": "7b5fd074503f9073b7907154dd5faa40e88e2db8f9cd2b3f93e8ffd35d6dd144",
+      "reference_method": "visual-transcription; ice blue sampled approximation",
+      "colors": [
+        "#9371A4",
+        "#EAF3FA"
+      ]
+    },
+    {
+      "id": "theme-03",
+      "name": "Grape Beige",
+      "name_ar": "عنب وبيج",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.27.jpeg",
+      "reference_sha256": "7b157bbee7a284bacd88b474899d0833055a141fd84afc7448df7546f22b237b",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#65172E",
+        "#C8AD86"
+      ]
+    },
+    {
+      "id": "theme-04",
+      "name": "Ruby Lavender",
+      "name_ar": "ياقوت وخزامى",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.28.jpeg",
+      "reference_sha256": "5f957455f040106d49b77a7d4d39ec13de06f80a248a94797bc21a4780373d56",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#631F31",
+        "#CFBFCE"
+      ]
+    },
+    {
+      "id": "theme-05",
+      "name": "Eclipse Honey",
+      "name_ar": "كسوف وعسل",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.30.jpeg",
+      "reference_sha256": "82f61a0cecfa9aa7e30ab6a1500bfc8c02d9cfd299695479f7ee23a0adfd1b98",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#213555",
+        "#4F709C",
+        "#E5D283"
+      ]
+    },
+    {
+      "id": "theme-06",
+      "name": "Indigo Jade",
+      "name_ar": "نيلي ويشم",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.44.jpeg",
+      "reference_sha256": "59d470858aaef13d257a6233d9f3941a1ebaa286b2f6a68b1c02e445c56450f6",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F6F1DE",
+        "#3E3F5B",
+        "#8AB2A6"
+      ]
+    },
+    {
+      "id": "theme-07",
+      "name": "Desert Teal",
+      "name_ar": "صحراء وفيروز",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.45.jpeg",
+      "reference_sha256": "0260ce19ae061058f6100084d655166f50b19e9f687221ca78eed13571079d22",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#E76F51",
+        "#FDF0D5",
+        "#249D8F"
+      ]
+    },
+    {
+      "id": "theme-08",
+      "name": "Sunburst Riviera",
+      "name_ar": "شمس وريفييرا",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.46.jpeg",
+      "reference_sha256": "9b1e320f62d2cbeeb4fc72f79e6db61ff0a636feab3c83c129dfaf2654f18474",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#FFB400",
+        "#FFFBE0",
+        "#2994B2"
+      ]
+    },
+    {
+      "id": "theme-09",
+      "name": "Apricot Rose",
+      "name_ar": "مشمش وورد",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.47.jpeg",
+      "reference_sha256": "6a9e046fc463222eeac63fc96eaa8438d963a430cde17dab841023d7cfd3bf86",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F4BF96",
+        "#FCF5ED",
+        "#CE5A67"
+      ]
+    },
+    {
+      "id": "theme-10",
+      "name": "Cocoa Biscuit",
+      "name_ar": "كاكاو وبسكويت",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.48 (1).jpeg",
+      "reference_sha256": "d038f4adb001e955ca71d5a55214efa06c6e1617471a0d84dec714f770811505",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#3A1F1A",
+        "#6B3E2E",
+        "#E8C9A8"
+      ]
+    },
+    {
+      "id": "theme-11",
+      "name": "Burnt Orange",
+      "name_ar": "برتقالي محروق",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.48.jpeg",
+      "reference_sha256": "c85c6b2f3e33a673f3f4c855e44c945552c296df9b8ae4a2fa1025d47f4ba74b",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#B85C32",
+        "#E6A65D",
+        "#5A3024"
+      ]
+    },
+    {
+      "id": "theme-12",
+      "name": "Coffee Biscuit",
+      "name_ar": "قهوة وبسكويت",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.49 (1).jpeg",
+      "reference_sha256": "7cc56361f39ffdf76c024eaf106ac81bc3d764461b656a682ce0b14d67e3646e",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#80513A",
+        "#D8B28F",
+        "#3B211A"
+      ]
+    },
+    {
+      "id": "theme-13",
+      "name": "Coffee Slate",
+      "name_ar": "قهوة وأردواز",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.49.jpeg",
+      "reference_sha256": "e98e04d637606fb1083c0b627733e54d93b5fe663735e9d60909046a17ccc638",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#452829",
+        "#57595B",
+        "#E8D1C5"
+      ]
+    },
+    {
+      "id": "theme-14",
+      "name": "Orchid Sunset",
+      "name_ar": "أوركيد وغروب",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.50 (1).jpeg",
+      "reference_sha256": "8e9564846ff6acfd8cd12375a75aaba38d0f92e1f9229df8bc116a0da35f10da",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#7356C9",
+        "#D47AC8",
+        "#F5A1C4"
+      ]
+    },
+    {
+      "id": "theme-15",
+      "name": "Indigo Lavender",
+      "name_ar": "نيلي ولافندر",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.50 (2).jpeg",
+      "reference_sha256": "7da5058d7f1c1a1a21dbd492909d6347129b4f202ec74ff7270cc05958146ddb",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#55449F",
+        "#9B67C8",
+        "#E69BD1"
+      ]
+    },
+    {
+      "id": "theme-16",
+      "name": "Coffee Rust",
+      "name_ar": "قهوة وصدأ",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.50.jpeg",
+      "reference_sha256": "17f9412336aef0ff2d191c22d562426a8f4d551947eb2ea6e5dea1ec15a7501d",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#3B302A",
+        "#D9C3A5",
+        "#B85C38"
+      ]
+    },
+    {
+      "id": "theme-17",
+      "name": "Mulberry Garden",
+      "name_ar": "توت وحديقة",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.51 (1).jpeg",
+      "reference_sha256": "5d596a02e7f52195c4743c5262f4ef785e37c554e1f558232d9de2226f1960f6",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#744577",
+        "#F0E9B6",
+        "#ACCFA3",
+        "#84C5B1"
+      ]
+    },
+    {
+      "id": "theme-18",
+      "name": "Horizon Estate",
+      "name_ar": "أفق وبنفسج",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.51 (2).jpeg",
+      "reference_sha256": "dc9c6c08dc772e2b404c583c01a88aa92e8c7247a479f680178b26ad134447fc",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F5EDCE",
+        "#72AFCC",
+        "#58287F"
+      ]
+    },
+    {
+      "id": "theme-19",
+      "name": "Galaxy Pearl",
+      "name_ar": "مجرة ولؤلؤ",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.51.jpeg",
+      "reference_sha256": "8262a685a48f6963d91dde2596991cd871ff970e033d0fd85bc4bc0598f765e4",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#2A2F4F",
+        "#917FB3",
+        "#FDE2F3"
+      ]
+    },
+    {
+      "id": "theme-20",
+      "name": "Vivid Blue Gray",
+      "name_ar": "برتقالي وأزرق رمادي",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.52 (1).jpeg",
+      "reference_sha256": "a0e84b2ea8b0a44fb62bcb4f7075d244a6bdcb3d1d93c9a7c5d36c4afa9ea292",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#FE7743",
+        "#EFEEEA",
+        "#273F4F",
+        "#161616"
+      ]
+    },
+    {
+      "id": "theme-21",
+      "name": "Cotton Ocean",
+      "name_ar": "قطن ومحيط",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.52.jpeg",
+      "reference_sha256": "35e28bf9bd74545f159dddb8054498d13c6a94ba9295766a8c2003b218cd122e",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#FFCFEF",
+        "#0A97B0",
+        "#0A5EB0",
+        "#2A3335"
+      ]
+    },
+    {
+      "id": "theme-22",
+      "name": "Eclipse Wisteria",
+      "name_ar": "كسوف وويستريا",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.53 (1).jpeg",
+      "reference_sha256": "0933fd5683f5fb25493eb4f5b968054e98ea51002b883d747fdb2d9e32b481a4",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#213C51",
+        "#6594B1",
+        "#DDAED3",
+        "#EEEEEE"
+      ]
+    },
+    {
+      "id": "theme-23",
+      "name": "Vanilla Tangerine",
+      "name_ar": "فانيليا ويوسفي",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.53 (2).jpeg",
+      "reference_sha256": "6a27afe95919e0002139d7596607ca9c02b357ebd06b674a94bb52c892703f0e",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F5F1E7",
+        "#FD8B3C"
+      ]
+    },
+    {
+      "id": "theme-24",
+      "name": "Forest Peach",
+      "name_ar": "غابة وخوخ",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.53.jpeg",
+      "reference_sha256": "123cca34b758582915afccc7e3a512ea87b5d310298f4b6b30ce6cda3e23112f",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#1D4533",
+        "#F7EAE0",
+        "#F9D2BA",
+        "#5E3122"
+      ]
+    },
+    {
+      "id": "theme-25",
+      "name": "Noir Blaze",
+      "name_ar": "حبر ولهب",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.54 (1).jpeg",
+      "reference_sha256": "a0807a099ffd3215fcafe578de82019e131a394a15e7c0f4d250a0800fa5fb4f",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#1E1E1E",
+        "#E95C2B"
+      ]
+    },
+    {
+      "id": "theme-26",
+      "name": "Frost Mango",
+      "name_ar": "صقيع ومانجو",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.54 (2).jpeg",
+      "reference_sha256": "276266795c990c07ad2fae82fa7de8cb298f74f0da6c17c0ec91f3039f686e75",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#E8F7FE",
+        "#FC9F1A"
+      ]
+    },
+    {
+      "id": "theme-27",
+      "name": "Meadow Butter",
+      "name_ar": "مرج وزبدة",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.54.jpeg",
+      "reference_sha256": "62f26de15d99ebb81bf1b39cd2a8728cca323d9ce86824cdfd10955a03e5b820",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#90C52C",
+        "#FDEAB4"
+      ]
+    },
+    {
+      "id": "theme-28",
+      "name": "Granite Rose",
+      "name_ar": "جرانيت وورد",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.55 (1).jpeg",
+      "reference_sha256": "6243d2978eea13ccb203dad6bbf2af698e6495e5c44f9752eb5fa403cfa05ef9",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#435B66",
+        "#A76F6F",
+        "#F4C2B2"
+      ]
+    },
+    {
+      "id": "theme-29",
+      "name": "Blaze Butter",
+      "name_ar": "لهب وزبدة",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.55.jpeg",
+      "reference_sha256": "c4201001fe5570c32c6d320071b49b410ec5f4b7bd008c7911b85de6e8d0afee",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#E95C2B",
+        "#FDEAB4"
+      ]
+    },
+    {
+      "id": "theme-30",
+      "name": "Midnight Ocean",
+      "name_ar": "ليل ومحيط",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.56 (1).jpeg",
+      "reference_sha256": "806b8e28734d1e421618f4add025009c69ad8bc5cad1a42635f1e28c69510b93",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#0C2C55",
+        "#629FAD",
+        "#EDEDCE"
+      ]
+    },
+    {
+      "id": "theme-31",
+      "name": "Coral Harbor",
+      "name_ar": "مرجان ومرفأ",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.56 (2).jpeg",
+      "reference_sha256": "c009837115a932bd972ec1ef68a33276a41a23c85111591ce81157544a5ae504",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#C96868",
+        "#FADFA1",
+        "#7EACB5"
+      ]
+    },
+    {
+      "id": "theme-32",
+      "name": "Breeze Cherry",
+      "name_ar": "نسيم وكرز",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.56.jpeg",
+      "reference_sha256": "13a58363e4776f1cc711de1500f1acd9ef6ff9e8be5b5d872d81008210f24652",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#5EABD6",
+        "#FEFBC7",
+        "#FFB4B4"
+      ]
+    },
+    {
+      "id": "theme-33",
+      "name": "Midnight Platinum",
+      "name_ar": "ليل وبلاتين",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.57 (1).jpeg",
+      "reference_sha256": "9f7a45e024e4c0692741655c74958f578721d416888618df1be929c6df2d6dc9",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#050A18",
+        "#12284B",
+        "#94A3B8",
+        "#F1F5F9"
+      ]
+    },
+    {
+      "id": "theme-34",
+      "name": "Vintage Forest",
+      "name_ar": "ورق وغابة",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.57.jpeg",
+      "reference_sha256": "50bdbaa95bbe9e768001a7e7d6894d1a1fd0bac145dda0d3697f8b2f3efb92b2",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#EBE1D1",
+        "#41644A",
+        "#0D4715"
+      ]
+    },
+    {
+      "id": "theme-35",
+      "name": "Almond Plum",
+      "name_ar": "لوز وبرقوق",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.20.jpeg",
+      "reference_sha256": "a2597bf20fdb17b6e955374d64b36bd5388efd6052c99f6d34e5748bea48a6e4",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#EBD3BB",
+        "#49252F",
+        "#101211"
+      ]
+    },
+    {
+      "id": "theme-36",
+      "name": "Olive Punch",
+      "name_ar": "زيتون وقرمزي",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.21 (1).jpeg",
+      "reference_sha256": "16a2fdc4e6e9132acd714427d96ac32a6646a8a51dd66e5e3e59f6ed6caa8059",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#FFFECD",
+        "#B0BC68",
+        "#EB313F"
+      ]
+    },
+    {
+      "id": "theme-37",
+      "name": "Fawn Blue",
+      "name_ar": "رملي وأزرق",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.21.jpeg",
+      "reference_sha256": "7bedc93862178ff5b6e6734e479f6161e850ebf58ef8cc6ce999da2c6237a956",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F8E6D2",
+        "#D1B17C",
+        "#0C10E3"
+      ]
+    },
+    {
+      "id": "theme-38",
+      "name": "Beige Chartreuse",
+      "name_ar": "بيج وليموني",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.22 (1).jpeg",
+      "reference_sha256": "8923902d2bbc0b1802c171923960a8a7d018b06835d6c5c4032db3d6cb1ab52b",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F1EEE7",
+        "#CFDC66",
+        "#272B2E"
+      ]
+    },
+    {
+      "id": "theme-39",
+      "name": "Petal Berry",
+      "name_ar": "بتلات وتوت",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.22.jpeg",
+      "reference_sha256": "c63cc26bfe4e1db4edd28ed73305243b7d3223f66f4b038b43071bac4f996f31",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#FEDDE8",
+        "#E47130",
+        "#974472"
+      ]
+    },
+    {
+      "id": "theme-40",
+      "name": "Tea Bubblegum",
+      "name_ar": "شاي ووردي",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.23 (1).jpeg",
+      "reference_sha256": "a1de8adea3bdbe88b3f76480090dc992b475e0afa87b4cc8ed71802bddbb6d79",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#C2F0C2",
+        "#A9D6E5",
+        "#FF5F8F"
+      ]
+    },
+    {
+      "id": "theme-41",
+      "name": "Frost Indigo",
+      "name_ar": "صقيع ونيلي",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.23.jpeg",
+      "reference_sha256": "191d0a50b7fe253f97444d017a23464717903d79e1f207607c6ebdec9532eac6",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#F5F5F5",
+        "#DBFFE3",
+        "#6200EA"
+      ]
+    },
+    {
+      "id": "theme-42",
+      "name": "Pistachio Beige",
+      "name_ar": "فستق وبيج",
+      "reference_filename": "WhatsApp Image 2026-12-27 at 04.30.24.jpeg",
+      "reference_sha256": "663af0c4137445d89db973f8927866c96e61f482b6ecf808ebbd461c127cc437",
+      "reference_method": "visual-transcription of reference palette",
+      "colors": [
+        "#685514",
+        "#C8AD86"
+      ]
+    }
+  ]
+}

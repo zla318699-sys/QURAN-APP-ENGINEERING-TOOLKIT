@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "name": "figma:figma-use",
+      "purpose": "سير العمل مع Figma",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "figma:figma-generate-design",
+      "purpose": "تصميم الأصلي والشاشات",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "figma:figma-generate-library",
+      "purpose": "بناء النظام المرئي",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "figma:figma-design-to-code",
+      "purpose": "ربط التصميم بالتطبيق",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "figma:figma-implement-motion",
+      "purpose": "2D فقط",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "figma:figma-add-prototyping",
+      "purpose": "الرحلات التفاعلية",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-antigravity-port:ui-ux-pro-max",
+      "purpose": "مراجعة UX انتقائيا مع قيد عدم الأيقونات و3D",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-antigravity-port:arabic-ux-microcopy",
+      "purpose": "نصوص عربية واضحة",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-antigravity-port:educational-motion-review",
+      "purpose": "الحركة التعليمية الهادئة",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:vercel-react-best-practices",
+      "purpose": "أداء React",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:vercel-composition-patterns",
+      "purpose": "تركيب المكونات",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:api-and-interface-design",
+      "purpose": "العقود",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:domain-modeling",
+      "purpose": "نموذج البيانات",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:incremental-implementation",
+      "purpose": "التنفيذ التدريجي",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:test-driven-development",
+      "purpose": "TDD",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:systematic-debugging",
+      "purpose": "تشخيص",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:security-best-practices",
+      "purpose": "الأمن",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:requesting-code-review",
+      "purpose": "مراجعة",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:documentation-and-adrs",
+      "purpose": "توثيق",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-github-skills:code-simplification",
+      "purpose": "ضبط التعقيد",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-study-tutor:active-recall-spaced-repetition",
+      "purpose": "استرجاع ومراجعة، تكييف لآيات الحفظ",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-study-tutor:source-evidence-guard",
+      "purpose": "منع الاستناد غير المدعوم",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-study-tutor:misconception-detector",
+      "purpose": "تحليل الفهم دون الحكم الديني",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "supabase:supabase",
+      "purpose": "اختياري لخدمة سحابية بعد فحص التكلفة",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "zain-antigravity-port:skillspector-review",
+      "purpose": "مراجعة المهارات قبل التبني",
+      "status": "catalog-listed-in-preparation",
+      "installed_in_project": false
+    },
+    {
+      "name": "quran-source-guardian",
+      "purpose": "حماية النص القرآني والروايات ومصادر العرض",
+      "status": "project-authored",
+      "path": "skills/quran-source-guardian/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-hifz-engine",
+      "purpose": "تصميم الحفظ والتسميع والمراجعة",
+      "status": "project-authored",
+      "path": "skills/quran-hifz-engine/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-recitation-audit",
+      "purpose": "تدقيق التسميع الصوتي ومقارنته بالمحفوظ",
+      "status": "project-authored",
+      "path": "skills/quran-recitation-audit/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-tajweed-validation",
+      "purpose": "التحقق المتخصص من التجويد والمخارج",
+      "status": "project-authored",
+      "path": "skills/quran-tajweed-validation/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-tafsir-evidence",
+      "purpose": "عرض التفسير بأمانة ومصادر قابلة للتتبع",
+      "status": "project-authored",
+      "path": "skills/quran-tafsir-evidence/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-stories-salaf-research",
+      "purpose": "جمع قصص القرآن وسير السلف وتعاملهم معه",
+      "status": "project-authored",
+      "path": "skills/quran-stories-salaf-research/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-tadabbur-learning",
+      "purpose": "تيسير الفهم والتدبر والعمل",
+      "status": "project-authored",
+      "path": "skills/quran-tadabbur-learning/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-42-global-themes",
+      "purpose": "إدارة الهويات البصرية العالمية الـ42",
+      "status": "project-authored",
+      "path": "skills/quran-42-global-themes/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-accessibility-rtl",
+      "purpose": "إتاحة القراءة والتنقل بالعربية",
+      "status": "project-authored",
+      "path": "skills/quran-accessibility-rtl/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-offline-privacy",
+      "purpose": "التخزين المحلي والمزامنة والخصوصية",
+      "status": "project-authored",
+      "path": "skills/quran-offline-privacy/SKILL.md",
+      "installed_in_project": true
+    },
+    {
+      "name": "quran-release-gate",
+      "purpose": "بوابة جودة وأمان قبل الإصدار",
+      "status": "project-authored",
+      "path": "skills/quran-release-gate/SKILL.md",
+      "installed_in_project": true
+    }
+  ]
+}

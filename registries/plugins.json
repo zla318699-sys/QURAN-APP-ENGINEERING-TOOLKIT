@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "purpose": "مستودع مستقل، مراجعة PR",
+      "gate": "مستودع خاص؛ الإذن حسب مهمة المستخدم؛ لا نشر عام",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "purpose": "42 theme tokens، UI، prototype",
+      "gate": "مثبت؛ تحقق من الحصص المجانية؛ لا Code Connect مدفوع",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Context7",
+      "url": "https://context7.com/",
+      "purpose": "توثيق رسمي حديث للمكتبات",
+      "gate": "مثبت",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "purpose": "اختيار سحابي لاحق",
+      "gate": "مثبت؛ لا مشروع حتى فحص التكلفة، الافتراضي PostgreSQL محلي",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Vercel",
+      "url": "https://vercel.com/",
+      "purpose": "نشر نسخة اختبار لاحقا",
+      "gate": "مثبت؛ لا نشر أو دفع",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Zain GitHub Skills",
+      "url": null,
+      "purpose": "هندسة",
+      "gate": "مهارات متاحة في الجلسة",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Zain Antigravity Port",
+      "url": null,
+      "purpose": "تصميم RTL وحركة ومراجعة",
+      "gate": "مهارات متاحة في الجلسة",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    },
+    {
+      "name": "Zain Study Tutor",
+      "url": null,
+      "purpose": "استرجاع ومصادر",
+      "gate": "مهارات متاحة في الجلسة",
+      "status": "catalog-listed",
+      "configured_in_project": false
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "name": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "purpose": "فحص التفاعل",
+      "gate": "مرجع، لا تثبيت في هذه الجلسة",
+      "status": "candidate",
+      "configured_in_project": false,
+      "kind": "mcp-candidate"
+    },
+    {
+      "name": "Chrome DevTools MCP",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "purpose": "فحص المتصفح والأداء",
+      "gate": "مرجع، لا تثبيت في هذه الجلسة",
+      "status": "candidate",
+      "configured_in_project": false,
+      "kind": "mcp-candidate"
+    },
+    {
+      "name": "Quran Content Adapter (مشروع محلي)",
+      "url": null,
+      "purpose": "adapter للبيانات الموثقة",
+      "gate": "مكون مقترح وليس MCP رسميا؛ لا مفاتيح في العميل",
+      "status": "candidate",
+      "configured_in_project": false,
+      "kind": "local-adapter-not-mcp"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "purpose": "عمليات المستودع المصرح بها",
+      "kind": "connected-tool-reference",
+      "status": "catalog-listed",
+      "configured_in_project": false,
+      "gate": "تحقق من توفر خدمة MCP الفعلية وإذن الحساب والتكلفة؛ لا إعداد تلقائي"
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "purpose": "تصميم وتوكنز",
+      "kind": "connected-tool-reference",
+      "status": "catalog-listed",
+      "configured_in_project": false,
+      "gate": "تحقق من توفر خدمة MCP الفعلية وإذن الحساب والتكلفة؛ لا إعداد تلقائي"
+    },
+    {
+      "name": "Context7",
+      "url": "https://context7.com/",
+      "purpose": "توثيق حديث",
+      "kind": "connected-tool-reference",
+      "status": "catalog-listed",
+      "configured_in_project": false,
+      "gate": "تحقق من توفر خدمة MCP الفعلية وإذن الحساب والتكلفة؛ لا إعداد تلقائي"
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "purpose": "قاعدة اختيارية",
+      "kind": "connected-tool-reference",
+      "status": "catalog-listed",
+      "configured_in_project": false,
+      "gate": "تحقق من توفر خدمة MCP الفعلية وإذن الحساب والتكلفة؛ لا إعداد تلقائي"
+    },
+    {
+      "name": "Vercel",
+      "url": "https://vercel.com/",
+      "purpose": "نشر اختياري",
+      "kind": "connected-tool-reference",
+      "status": "catalog-listed",
+      "configured_in_project": false,
+      "gate": "تحقق من توفر خدمة MCP الفعلية وإذن الحساب والتكلفة؛ لا إعداد تلقائي"
+    }
+  ]
+}

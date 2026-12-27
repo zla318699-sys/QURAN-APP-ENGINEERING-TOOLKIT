@@ -1,0 +1,1224 @@
+{
+  "schema_version": 1,
+  "scope": "global",
+  "entries": [
+    {
+      "id": "theme-01",
+      "name": "Tomato Grape",
+      "name_ar": "طماطم وعنب",
+      "light": {
+        "background": "#FDE6E0",
+        "surface": "#F7F5F5",
+        "surface-alt": "#FEEFEC",
+        "text": "#14060A",
+        "muted": "#924A38",
+        "accent": "#A3523F",
+        "border": "#D06951",
+        "primary": "#A3523F",
+        "on-primary": "#FFFFFF",
+        "focus": "#CF6950"
+      },
+      "dark": {
+        "background": "#1A131A",
+        "surface": "#211A1C",
+        "surface-alt": "#2E2020",
+        "text": "#D4C5C9",
+        "muted": "#F8B09E",
+        "accent": "#F37B5E",
+        "border": "#F48B71",
+        "primary": "#F37B5E",
+        "on-primary": "#000000",
+        "focus": "#F37B5E"
+      }
+    },
+    {
+      "id": "theme-02",
+      "name": "Heather Ice",
+      "name_ar": "خزامى وجليد",
+      "light": {
+        "background": "#FBFDFE",
+        "surface": "#FAF9FB",
+        "surface-alt": "#F2EEF4",
+        "text": "#251C29",
+        "muted": "#584462",
+        "accent": "#80628F",
+        "border": "#816390",
+        "primary": "#80628F",
+        "on-primary": "#FFFFFF",
+        "focus": "#9371A4"
+      },
+      "dark": {
+        "background": "#25212E",
+        "surface": "#202328",
+        "surface-alt": "#211E29",
+        "text": "#E4DCE8",
+        "muted": "#BEAAC8",
+        "accent": "#9D7EAC",
+        "border": "#A082AF",
+        "primary": "#9D7EAC",
+        "on-primary": "#000000",
+        "focus": "#9371A4"
+      }
+    },
+    {
+      "id": "theme-03",
+      "name": "Grape Beige",
+      "name_ar": "عنب وبيج",
+      "light": {
+        "background": "#F5EFE8",
+        "surface": "#F8F5F6",
+        "surface-alt": "#EDE3E6",
+        "text": "#19060C",
+        "muted": "#3D0E1C",
+        "accent": "#65172E",
+        "border": "#591428",
+        "primary": "#65172E",
+        "on-primary": "#FFFFFF",
+        "focus": "#65172E"
+      },
+      "dark": {
+        "background": "#1E131B",
+        "surface": "#1E1E1F",
+        "surface-alt": "#1B131A",
+        "text": "#D8C5CB",
+        "muted": "#A77A87",
+        "accent": "#A77B88",
+        "border": "#915A6A",
+        "primary": "#A77B88",
+        "on-primary": "#000000",
+        "focus": "#905869"
+      }
+    },
+    {
+      "id": "theme-04",
+      "name": "Ruby Lavender",
+      "name_ar": "ياقوت وخزامى",
+      "light": {
+        "background": "#F6F3F6",
+        "surface": "#F8F5F6",
+        "surface-alt": "#ECE4E6",
+        "text": "#19080C",
+        "muted": "#3B131D",
+        "accent": "#631F31",
+        "border": "#571B2B",
+        "primary": "#631F31",
+        "on-primary": "#FFFFFF",
+        "focus": "#631F31"
+      },
+      "dark": {
+        "background": "#1D141B",
+        "surface": "#1E1F25",
+        "surface-alt": "#1B141A",
+        "text": "#D8C7CC",
+        "muted": "#A37C85",
+        "accent": "#A57D88",
+        "border": "#8F5D6B",
+        "primary": "#A57D88",
+        "on-primary": "#000000",
+        "focus": "#8F5E6B"
+      }
+    },
+    {
+      "id": "theme-05",
+      "name": "Eclipse Honey",
+      "name_ar": "كسوف وعسل",
+      "light": {
+        "background": "#FAF6E7",
+        "surface": "#F5F6F7",
+        "surface-alt": "#FCFAF0",
+        "text": "#080D15",
+        "muted": "#7B7147",
+        "accent": "#7C7147",
+        "border": "#9C8E59",
+        "primary": "#7C7147",
+        "on-primary": "#FFFFFF",
+        "focus": "#998D58"
+      },
+      "dark": {
+        "background": "#131821",
+        "surface": "#20201F",
+        "surface-alt": "#2C2B25",
+        "text": "#C8CCD4",
+        "muted": "#EFE4B5",
+        "accent": "#E5D283",
+        "border": "#E8D792",
+        "primary": "#E5D283",
+        "on-primary": "#000000",
+        "focus": "#E5D283"
+      }
+    },
+    {
+      "id": "theme-06",
+      "name": "Indigo Jade",
+      "name_ar": "نيلي ويشم",
+      "light": {
+        "background": "#FDFCF9",
+        "surface": "#F6F6F8",
+        "surface-alt": "#F1F6F4",
+        "text": "#101017",
+        "muted": "#536B64",
+        "accent": "#5B756E",
+        "border": "#73958B",
+        "primary": "#5B756E",
+        "on-primary": "#FFFFFF",
+        "focus": "#73948A"
+      },
+      "dark": {
+        "background": "#171922",
+        "surface": "#212326",
+        "surface-alt": "#20272A",
+        "text": "#CFCFD6",
+        "muted": "#B9D1CA",
+        "accent": "#8AB2A6",
+        "border": "#98BBB1",
+        "primary": "#8AB2A6",
+        "on-primary": "#000000",
+        "focus": "#8AB2A6"
+      }
+    },
+    {
+      "id": "theme-07",
+      "name": "Desert Teal",
+      "name_ar": "صحراء وفيروز",
+      "light": {
+        "background": "#FFFCF7",
+        "surface": "#F5FBFA",
+        "surface-alt": "#FCEEEA",
+        "text": "#092724",
+        "muted": "#8B4331",
+        "accent": "#AD533D",
+        "border": "#CB6247",
+        "primary": "#AD533D",
+        "on-primary": "#FFFFFF",
+        "focus": "#DB694D"
+      },
+      "dark": {
+        "background": "#13282A",
+        "surface": "#222325",
+        "surface-alt": "#2C1E1F",
+        "text": "#C8E6E3",
+        "muted": "#F1A997",
+        "accent": "#E76F51",
+        "border": "#EA8066",
+        "primary": "#E76F51",
+        "on-primary": "#000000",
+        "focus": "#E76F51"
+      }
+    },
+    {
+      "id": "theme-08",
+      "name": "Sunburst Riviera",
+      "name_ar": "شمس وريفييرا",
+      "light": {
+        "background": "#FFFEF9",
+        "surface": "#F5FAFC",
+        "surface-alt": "#FFF6E0",
+        "text": "#0A252C",
+        "muted": "#946900",
+        "accent": "#946800",
+        "border": "#BC8500",
+        "primary": "#946800",
+        "on-primary": "#FFFFFF",
+        "focus": "#BA8300"
+      },
+      "dark": {
+        "background": "#142730",
+        "surface": "#222326",
+        "surface-alt": "#2F2714",
+        "text": "#CAE4EC",
+        "muted": "#FFD266",
+        "accent": "#FFB400",
+        "border": "#FFBD1F",
+        "primary": "#FFB400",
+        "on-primary": "#000000",
+        "focus": "#FFB400"
+      }
+    },
+    {
+      "id": "theme-09",
+      "name": "Apricot Rose",
+      "name_ar": "مشمش وورد",
+      "light": {
+        "background": "#FEFDFC",
+        "surface": "#FDF8F8",
+        "surface-alt": "#F9EBED",
+        "text": "#34161A",
+        "muted": "#7C363E",
+        "accent": "#AF4C58",
+        "border": "#B54F5B",
+        "primary": "#AF4C58",
+        "on-primary": "#FFFFFF",
+        "focus": "#CE5A67"
+      },
+      "dark": {
+        "background": "#2E1E24",
+        "surface": "#222327",
+        "surface-alt": "#291B21",
+        "text": "#F3D6D9",
+        "muted": "#E29CA4",
+        "accent": "#D36A76",
+        "border": "#D46E79",
+        "primary": "#D36A76",
+        "on-primary": "#000000",
+        "focus": "#CE5A67"
+      }
+    },
+    {
+      "id": "theme-10",
+      "name": "Cocoa Biscuit",
+      "name_ar": "كاكاو وبسكويت",
+      "light": {
+        "background": "#FBF5EE",
+        "surface": "#F6F5F5",
+        "surface-alt": "#FCF9F5",
+        "text": "#0E0806",
+        "muted": "#7E6E5C",
+        "accent": "#7D6D5B",
+        "border": "#9F8A73",
+        "primary": "#7D6D5B",
+        "on-primary": "#FFFFFF",
+        "focus": "#9E8972"
+      },
+      "dark": {
+        "background": "#171417",
+        "surface": "#202022",
+        "surface-alt": "#2C2A2A",
+        "text": "#CEC7C6",
+        "muted": "#F1DFCB",
+        "accent": "#E8C9A8",
+        "border": "#EBCFB2",
+        "primary": "#E8C9A8",
+        "on-primary": "#000000",
+        "focus": "#E8C9A8"
+      }
+    },
+    {
+      "id": "theme-11",
+      "name": "Burnt Orange",
+      "name_ar": "برتقالي محروق",
+      "light": {
+        "background": "#FAEEE0",
+        "surface": "#F8F6F5",
+        "surface-alt": "#FCF4EC",
+        "text": "#160C09",
+        "muted": "#8A6438",
+        "accent": "#8C6539",
+        "border": "#B28048",
+        "primary": "#8C6539",
+        "on-primary": "#FFFFFF",
+        "focus": "#B18048"
+      },
+      "dark": {
+        "background": "#1C1719",
+        "surface": "#201D1C",
+        "surface-alt": "#2C2520",
+        "text": "#D6CBC8",
+        "muted": "#F0CA9E",
+        "accent": "#E6A65D",
+        "border": "#E9B170",
+        "primary": "#E6A65D",
+        "on-primary": "#000000",
+        "focus": "#E6A65D"
+      }
+    },
+    {
+      "id": "theme-12",
+      "name": "Coffee Biscuit",
+      "name_ar": "قهوة وبسكويت",
+      "light": {
+        "background": "#F8F0EA",
+        "surface": "#F6F5F5",
+        "surface-alt": "#FAF6F2",
+        "text": "#0F0806",
+        "muted": "#816A55",
+        "accent": "#7F6954",
+        "border": "#A2856B",
+        "primary": "#7F6954",
+        "on-primary": "#FFFFFF",
+        "focus": "#A2866B"
+      },
+      "dark": {
+        "background": "#171417",
+        "surface": "#1F1E20",
+        "surface-alt": "#2A2727",
+        "text": "#CEC8C6",
+        "muted": "#E8D1BC",
+        "accent": "#D8B28F",
+        "border": "#DDBB9C",
+        "primary": "#D8B28F",
+        "on-primary": "#000000",
+        "focus": "#D8B28F"
+      }
+    },
+    {
+      "id": "theme-13",
+      "name": "Coffee Slate",
+      "name_ar": "قهوة وأردواز",
+      "light": {
+        "background": "#FBF6F4",
+        "surface": "#F7F5F5",
+        "surface-alt": "#FCF9F8",
+        "text": "#110A0A",
+        "muted": "#7A6E68",
+        "accent": "#796D66",
+        "border": "#998A82",
+        "primary": "#796D66",
+        "on-primary": "#FFFFFF",
+        "focus": "#998A82"
+      },
+      "dark": {
+        "background": "#18161A",
+        "surface": "#202024",
+        "surface-alt": "#2C2B2E",
+        "text": "#D0C9CA",
+        "muted": "#F1E3DC",
+        "accent": "#E8D1C5",
+        "border": "#EBD7CC",
+        "primary": "#E8D1C5",
+        "on-primary": "#000000",
+        "focus": "#E8D1C5"
+      }
+    },
+    {
+      "id": "theme-14",
+      "name": "Orchid Sunset",
+      "name_ar": "أوركيد وغروب",
+      "light": {
+        "background": "#FDEDF4",
+        "surface": "#F9F7FD",
+        "surface-alt": "#EEEBF9",
+        "text": "#1D1632",
+        "muted": "#453479",
+        "accent": "#7356C9",
+        "border": "#654CB1",
+        "primary": "#7356C9",
+        "on-primary": "#FFFFFF",
+        "focus": "#7356C9"
+      },
+      "dark": {
+        "background": "#201D33",
+        "surface": "#211D24",
+        "surface-alt": "#1D1B2E",
+        "text": "#DCD5F2",
+        "muted": "#AB9ADF",
+        "accent": "#8F78D4",
+        "border": "#846ACF",
+        "primary": "#8F78D4",
+        "on-primary": "#000000",
+        "focus": "#7356C9"
+      }
+    },
+    {
+      "id": "theme-15",
+      "name": "Indigo Lavender",
+      "name_ar": "نيلي ولافندر",
+      "light": {
+        "background": "#FAECF6",
+        "surface": "#F7F7FB",
+        "surface-alt": "#F3EDF8",
+        "text": "#151128",
+        "muted": "#5D3E78",
+        "accent": "#8559AC",
+        "border": "#885BB0",
+        "primary": "#8559AC",
+        "on-primary": "#FFFFFF",
+        "focus": "#9B67C8"
+      },
+      "dark": {
+        "background": "#1B1A2D",
+        "surface": "#201C25",
+        "surface-alt": "#221D2E",
+        "text": "#D4D0E7",
+        "muted": "#C3A4DE",
+        "accent": "#A272CC",
+        "border": "#A779CF",
+        "primary": "#A272CC",
+        "on-primary": "#000000",
+        "focus": "#9B67C8"
+      }
+    },
+    {
+      "id": "theme-16",
+      "name": "Coffee Rust",
+      "name_ar": "قهوة وصدأ",
+      "light": {
+        "background": "#F8F4EE",
+        "surface": "#F6F6F5",
+        "surface-alt": "#F6EBE7",
+        "text": "#0F0C0A",
+        "muted": "#6E3722",
+        "accent": "#A75433",
+        "border": "#A25131",
+        "primary": "#A75433",
+        "on-primary": "#FFFFFF",
+        "focus": "#B85C38"
+      },
+      "dark": {
+        "background": "#17171A",
+        "surface": "#1F1F22",
+        "surface-alt": "#261C1B",
+        "text": "#CECBCA",
+        "muted": "#D49D88",
+        "accent": "#C17152",
+        "border": "#C17050",
+        "primary": "#C17152",
+        "on-primary": "#000000",
+        "focus": "#B85C38"
+      }
+    },
+    {
+      "id": "theme-17",
+      "name": "Mulberry Garden",
+      "name_ar": "توت وحديقة",
+      "light": {
+        "background": "#FCFBF1",
+        "surface": "#F9F7F9",
+        "surface-alt": "#F0F8F6",
+        "text": "#1D111E",
+        "muted": "#4F766A",
+        "accent": "#51786C",
+        "border": "#669889",
+        "primary": "#51786C",
+        "on-primary": "#FFFFFF",
+        "focus": "#669888"
+      },
+      "dark": {
+        "background": "#201A26",
+        "surface": "#212223",
+        "surface-alt": "#1F292B",
+        "text": "#DCD0DD",
+        "muted": "#B5DCD0",
+        "accent": "#84C5B1",
+        "border": "#93CCBA",
+        "primary": "#84C5B1",
+        "on-primary": "#000000",
+        "focus": "#84C5B1"
+      }
+    },
+    {
+      "id": "theme-18",
+      "name": "Horizon Estate",
+      "name_ar": "أفق وبنفسج",
+      "light": {
+        "background": "#FDFCF6",
+        "surface": "#F7F5F9",
+        "surface-alt": "#EEF5F9",
+        "text": "#160A20",
+        "muted": "#44697A",
+        "accent": "#4C7589",
+        "border": "#6094AD",
+        "primary": "#4C7589",
+        "on-primary": "#FFFFFF",
+        "focus": "#6093AB"
+      },
+      "dark": {
+        "background": "#1C1628",
+        "surface": "#212225",
+        "surface-alt": "#1D262F",
+        "text": "#D5C9DF",
+        "muted": "#AACFE0",
+        "accent": "#72AFCC",
+        "border": "#83B9D2",
+        "primary": "#72AFCC",
+        "on-primary": "#000000",
+        "focus": "#72AFCC"
+      }
+    },
+    {
+      "id": "theme-19",
+      "name": "Galaxy Pearl",
+      "name_ar": "مجرة ولؤلؤ",
+      "light": {
+        "background": "#FFF9FD",
+        "surface": "#F5F6F7",
+        "surface-alt": "#F2F0F6",
+        "text": "#0A0C14",
+        "muted": "#574C6B",
+        "accent": "#756791",
+        "border": "#80709E",
+        "primary": "#756791",
+        "on-primary": "#FFFFFF",
+        "focus": "#917FB3"
+      },
+      "dark": {
+        "background": "#141720",
+        "surface": "#222228",
+        "surface-alt": "#21202B",
+        "text": "#CACBD3",
+        "muted": "#BDB2D1",
+        "accent": "#9382B5",
+        "border": "#9E8EBC",
+        "primary": "#9382B5",
+        "on-primary": "#000000",
+        "focus": "#917FB3"
+      }
+    },
+    {
+      "id": "theme-20",
+      "name": "Vivid Blue Gray",
+      "name_ar": "برتقالي وأزرق رمادي",
+      "light": {
+        "background": "#FCFCFB",
+        "surface": "#F5F5F5",
+        "surface-alt": "#FFEFE8",
+        "text": "#060606",
+        "muted": "#984728",
+        "accent": "#AF522E",
+        "border": "#E0693B",
+        "primary": "#AF522E",
+        "on-primary": "#FFFFFF",
+        "focus": "#E0693B"
+      },
+      "dark": {
+        "background": "#111317",
+        "surface": "#212227",
+        "surface-alt": "#2F1F1D",
+        "text": "#C5C5C5",
+        "muted": "#FEAD8E",
+        "accent": "#FE7743",
+        "border": "#FE875A",
+        "primary": "#FE7743",
+        "on-primary": "#000000",
+        "focus": "#FE7743"
+      }
+    },
+    {
+      "id": "theme-21",
+      "name": "Cotton Ocean",
+      "name_ar": "قطن ومحيط",
+      "light": {
+        "background": "#FFF6FC",
+        "surface": "#F5F6F6",
+        "surface-alt": "#E2F3F6",
+        "text": "#0A0D0D",
+        "muted": "#065B6A",
+        "accent": "#08778B",
+        "border": "#09859B",
+        "primary": "#08778B",
+        "on-primary": "#FFFFFF",
+        "focus": "#0A97B0"
+      },
+      "dark": {
+        "background": "#14171C",
+        "surface": "#222027",
+        "surface-alt": "#0F232B",
+        "text": "#CACCCC",
+        "muted": "#6CC1D0",
+        "accent": "#0A97B0",
+        "border": "#27A3B9",
+        "primary": "#0A97B0",
+        "on-primary": "#000000",
+        "focus": "#0A97B0"
+      }
+    },
+    {
+      "id": "theme-22",
+      "name": "Eclipse Wisteria",
+      "name_ar": "كسوف وويستريا",
+      "light": {
+        "background": "#FCFCFC",
+        "surface": "#F5F6F7",
+        "surface-alt": "#EDF2F6",
+        "text": "#080F14",
+        "muted": "#3D596A",
+        "accent": "#4E7288",
+        "border": "#59829C",
+        "primary": "#4E7288",
+        "on-primary": "#FFFFFF",
+        "focus": "#6391AD"
+      },
+      "dark": {
+        "background": "#131920",
+        "surface": "#212227",
+        "surface-alt": "#1B232B",
+        "text": "#C8CED4",
+        "muted": "#A3BFD0",
+        "accent": "#6594B1",
+        "border": "#77A1BA",
+        "primary": "#6594B1",
+        "on-primary": "#000000",
+        "focus": "#6594B1"
+      }
+    },
+    {
+      "id": "theme-23",
+      "name": "Vanilla Tangerine",
+      "name_ar": "فانيليا ويوسفي",
+      "light": {
+        "background": "#FDFCFA",
+        "surface": "#FFFAF6",
+        "surface-alt": "#FFF1E8",
+        "text": "#3F230F",
+        "muted": "#985324",
+        "accent": "#A75C28",
+        "border": "#D27332",
+        "primary": "#A75C28",
+        "on-primary": "#FFFFFF",
+        "focus": "#D27332"
+      },
+      "dark": {
+        "background": "#36251D",
+        "surface": "#212327",
+        "surface-alt": "#2F221C",
+        "text": "#FEE2CE",
+        "muted": "#FEB98A",
+        "accent": "#FD8B3C",
+        "border": "#FD9953",
+        "primary": "#FD8B3C",
+        "on-primary": "#000000",
+        "focus": "#FD8B3C"
+      }
+    },
+    {
+      "id": "theme-24",
+      "name": "Forest Peach",
+      "name_ar": "غابة وخوخ",
+      "light": {
+        "background": "#FDFBF9",
+        "surface": "#F8F6F5",
+        "surface-alt": "#FEFAF7",
+        "text": "#180C08",
+        "muted": "#806C60",
+        "accent": "#816D61",
+        "border": "#A28979",
+        "primary": "#816D61",
+        "on-primary": "#FFFFFF",
+        "focus": "#A28879"
+      },
+      "dark": {
+        "background": "#1C1719",
+        "surface": "#212226",
+        "surface-alt": "#2E2B2C",
+        "text": "#D7CCC8",
+        "muted": "#FBE4D6",
+        "accent": "#F9D2BA",
+        "border": "#FAD7C2",
+        "primary": "#F9D2BA",
+        "on-primary": "#000000",
+        "focus": "#F9D2BA"
+      }
+    },
+    {
+      "id": "theme-25",
+      "name": "Noir Blaze",
+      "name_ar": "حبر ولهب",
+      "light": {
+        "background": "#FBE0D7",
+        "surface": "#F5F5F5",
+        "surface-alt": "#FCEBE6",
+        "text": "#080808",
+        "muted": "#8C371A",
+        "accent": "#AF4520",
+        "border": "#CD5126",
+        "primary": "#AF4520",
+        "on-primary": "#FFFFFF",
+        "focus": "#DD5729"
+      },
+      "dark": {
+        "background": "#121418",
+        "surface": "#201819",
+        "surface-alt": "#2C1C1A",
+        "text": "#C7C7C7",
+        "muted": "#F29D80",
+        "accent": "#E95C2B",
+        "border": "#EC7044",
+        "primary": "#E95C2B",
+        "on-primary": "#000000",
+        "focus": "#E95C2B"
+      }
+    },
+    {
+      "id": "theme-26",
+      "name": "Frost Mango",
+      "name_ar": "صقيع ومانجو",
+      "light": {
+        "background": "#FBFDFF",
+        "surface": "#FFFBF5",
+        "surface-alt": "#FFF3E4",
+        "text": "#3F2806",
+        "muted": "#975F10",
+        "accent": "#9C6310",
+        "border": "#C67D14",
+        "primary": "#9C6310",
+        "on-primary": "#FFFFFF",
+        "focus": "#C57C14"
+      },
+      "dark": {
+        "background": "#362917",
+        "surface": "#202328",
+        "surface-alt": "#2F2417",
+        "text": "#FEE7C6",
+        "muted": "#FDC576",
+        "accent": "#FC9F1A",
+        "border": "#FCAB35",
+        "primary": "#FC9F1A",
+        "on-primary": "#000000",
+        "focus": "#FC9F1A"
+      }
+    },
+    {
+      "id": "theme-27",
+      "name": "Meadow Butter",
+      "name_ar": "مرج وزبدة",
+      "light": {
+        "background": "#FFFBF1",
+        "surface": "#FAFCF6",
+        "surface-alt": "#F2F8E6",
+        "text": "#24310B",
+        "muted": "#56761A",
+        "accent": "#597A1B",
+        "border": "#719A23",
+        "primary": "#597A1B",
+        "on-primary": "#FFFFFF",
+        "focus": "#709A22"
+      },
+      "dark": {
+        "background": "#242F1A",
+        "surface": "#222223",
+        "surface-alt": "#21291A",
+        "text": "#E3F0CA",
+        "muted": "#BCDC80",
+        "accent": "#90C52C",
+        "border": "#9DCC45",
+        "primary": "#90C52C",
+        "on-primary": "#000000",
+        "focus": "#90C52C"
+      }
+    },
+    {
+      "id": "theme-28",
+      "name": "Granite Rose",
+      "name_ar": "جرانيت وورد",
+      "light": {
+        "background": "#FDF3F0",
+        "surface": "#F7F8F8",
+        "surface-alt": "#FEF8F6",
+        "text": "#11171A",
+        "muted": "#856A61",
+        "accent": "#846960",
+        "border": "#A8857A",
+        "primary": "#846960",
+        "on-primary": "#FFFFFF",
+        "focus": "#A8867B"
+      },
+      "dark": {
+        "background": "#181E24",
+        "surface": "#211F23",
+        "surface-alt": "#2E292B",
+        "text": "#D0D6D9",
+        "muted": "#F8DAD1",
+        "accent": "#F4C2B2",
+        "border": "#F5C9BB",
+        "primary": "#F4C2B2",
+        "on-primary": "#000000",
+        "focus": "#F4C2B2"
+      }
+    },
+    {
+      "id": "theme-29",
+      "name": "Blaze Butter",
+      "name_ar": "لهب وزبدة",
+      "light": {
+        "background": "#FFFBF1",
+        "surface": "#FEF8F5",
+        "surface-alt": "#FCEBE6",
+        "text": "#3A170B",
+        "muted": "#8C371A",
+        "accent": "#B84922",
+        "border": "#CD5126",
+        "primary": "#B84922",
+        "on-primary": "#FFFFFF",
+        "focus": "#E95C2B"
+      },
+      "dark": {
+        "background": "#331E1A",
+        "surface": "#222223",
+        "surface-alt": "#2C1C1A",
+        "text": "#FAD6CA",
+        "muted": "#F29D80",
+        "accent": "#E95E2D",
+        "border": "#EC7044",
+        "primary": "#E95E2D",
+        "on-primary": "#000000",
+        "focus": "#E95C2B"
+      }
+    },
+    {
+      "id": "theme-30",
+      "name": "Midnight Ocean",
+      "name_ar": "ليل ومحيط",
+      "light": {
+        "background": "#FCFCF6",
+        "surface": "#F4F6F7",
+        "surface-alt": "#ECF3F5",
+        "text": "#030B15",
+        "muted": "#3B5F68",
+        "accent": "#48747E",
+        "border": "#568C98",
+        "primary": "#48747E",
+        "on-primary": "#FFFFFF",
+        "focus": "#5B94A1"
+      },
+      "dark": {
+        "background": "#0F1621",
+        "surface": "#212225",
+        "surface-alt": "#1B242A",
+        "text": "#C2CAD4",
+        "muted": "#A1C5CE",
+        "accent": "#629FAD",
+        "border": "#75ABB7",
+        "primary": "#629FAD",
+        "on-primary": "#000000",
+        "focus": "#629FAD"
+      }
+    },
+    {
+      "id": "theme-31",
+      "name": "Coral Harbor",
+      "name_ar": "مرجان ومرفأ",
+      "light": {
+        "background": "#FEF9ED",
+        "surface": "#FDF8F8",
+        "surface-alt": "#F9EDED",
+        "text": "#321A1A",
+        "muted": "#793E3E",
+        "accent": "#A55555",
+        "border": "#B15C5C",
+        "primary": "#A55555",
+        "on-primary": "#FFFFFF",
+        "focus": "#C96868"
+      },
+      "dark": {
+        "background": "#2E2024",
+        "surface": "#222121",
+        "surface-alt": "#281D22",
+        "text": "#F2D9D9",
+        "muted": "#DFA4A4",
+        "accent": "#CC7070",
+        "border": "#CF7A7A",
+        "primary": "#CC7070",
+        "on-primary": "#000000",
+        "focus": "#C96868"
+      }
+    },
+    {
+      "id": "theme-32",
+      "name": "Breeze Cherry",
+      "name_ar": "نسيم وكرز",
+      "light": {
+        "background": "#FFFEF4",
+        "surface": "#F8FBFD",
+        "surface-alt": "#ECF5FA",
+        "text": "#182B36",
+        "muted": "#386780",
+        "accent": "#407492",
+        "border": "#5294BA",
+        "primary": "#407492",
+        "on-primary": "#FFFFFF",
+        "focus": "#5193B8"
+      },
+      "dark": {
+        "background": "#1C2A36",
+        "surface": "#222324",
+        "surface-alt": "#1A2630",
+        "text": "#D7EAF5",
+        "muted": "#9ECDE6",
+        "accent": "#5EABD6",
+        "border": "#71B5DB",
+        "primary": "#5EABD6",
+        "on-primary": "#000000",
+        "focus": "#5EABD6"
+      }
+    },
+    {
+      "id": "theme-33",
+      "name": "Midnight Platinum",
+      "name_ar": "ليل وبلاتين",
+      "light": {
+        "background": "#FCFDFE",
+        "surface": "#F4F4F5",
+        "surface-alt": "#E3E5E9",
+        "text": "#010206",
+        "muted": "#0B182D",
+        "accent": "#12284B",
+        "border": "#102342",
+        "primary": "#12284B",
+        "on-primary": "#FFFFFF",
+        "focus": "#12284B"
+      },
+      "dark": {
+        "background": "#0E1117",
+        "surface": "#212328",
+        "surface-alt": "#10151E",
+        "text": "#C0C2C5",
+        "muted": "#7F8B9E",
+        "accent": "#7F8B9E",
+        "border": "#606F87",
+        "primary": "#7F8B9E",
+        "on-primary": "#000000",
+        "focus": "#606F86"
+      }
+    },
+    {
+      "id": "theme-34",
+      "name": "Vintage Forest",
+      "name_ar": "ورق وغابة",
+      "light": {
+        "background": "#FBF9F6",
+        "surface": "#F4F7F4",
+        "surface-alt": "#E2E9E3",
+        "text": "#031205",
+        "muted": "#082B0D",
+        "accent": "#0D4715",
+        "border": "#0B3E12",
+        "primary": "#0D4715",
+        "on-primary": "#FFFFFF",
+        "focus": "#0D4715"
+      },
+      "dark": {
+        "background": "#101A17",
+        "surface": "#202225",
+        "surface-alt": "#101917",
+        "text": "#C2D1C4",
+        "muted": "#6E9173",
+        "accent": "#6E9173",
+        "border": "#4A7550",
+        "primary": "#6E9173",
+        "on-primary": "#000000",
+        "focus": "#4A7550"
+      }
+    },
+    {
+      "id": "theme-35",
+      "name": "Almond Plum",
+      "name_ar": "لوز وبرقوق",
+      "light": {
+        "background": "#FBF7F2",
+        "surface": "#F4F4F4",
+        "surface-alt": "#FDFAF7",
+        "text": "#040404",
+        "muted": "#796D60",
+        "accent": "#7A6E61",
+        "border": "#998A7A",
+        "primary": "#7A6E61",
+        "on-primary": "#FFFFFF",
+        "focus": "#99897A"
+      },
+      "dark": {
+        "background": "#101216",
+        "surface": "#202023",
+        "surface-alt": "#2C2B2C",
+        "text": "#C3C4C4",
+        "muted": "#F3E5D6",
+        "accent": "#EBD3BB",
+        "border": "#EDD8C3",
+        "primary": "#EBD3BB",
+        "on-primary": "#000000",
+        "focus": "#EBD3BB"
+      }
+    },
+    {
+      "id": "theme-36",
+      "name": "Olive Punch",
+      "name_ar": "زيتون وقرمزي",
+      "light": {
+        "background": "#FFFFF6",
+        "surface": "#FEF6F6",
+        "surface-alt": "#FDE6E8",
+        "text": "#3B0C10",
+        "muted": "#8D1D26",
+        "accent": "#CA2A36",
+        "border": "#CF2B37",
+        "primary": "#CA2A36",
+        "on-primary": "#FFFFFF",
+        "focus": "#EB313F"
+      },
+      "dark": {
+        "background": "#33171D",
+        "surface": "#222425",
+        "surface-alt": "#2C161C",
+        "text": "#FACCCF",
+        "muted": "#F3838C",
+        "accent": "#EE5460",
+        "border": "#ED4A56",
+        "primary": "#EE5460",
+        "on-primary": "#000000",
+        "focus": "#EB313F"
+      }
+    },
+    {
+      "id": "theme-37",
+      "name": "Fawn Blue",
+      "name_ar": "رملي وأزرق",
+      "light": {
+        "background": "#FEFAF6",
+        "surface": "#F4F4FE",
+        "surface-alt": "#E2E2FC",
+        "text": "#030439",
+        "muted": "#070A88",
+        "accent": "#0C10E3",
+        "border": "#0B0EC8",
+        "primary": "#0C10E3",
+        "on-primary": "#FFFFFF",
+        "focus": "#0C10E3"
+      },
+      "dark": {
+        "background": "#0F1238",
+        "surface": "#212225",
+        "surface-alt": "#0F1232",
+        "text": "#C2C3F8",
+        "muted": "#7A7DF0",
+        "accent": "#797CF0",
+        "border": "#5659EB",
+        "primary": "#797CF0",
+        "on-primary": "#000000",
+        "focus": "#5558EB"
+      }
+    },
+    {
+      "id": "theme-38",
+      "name": "Beige Chartreuse",
+      "name_ar": "بيج وليموني",
+      "light": {
+        "background": "#FCFCFA",
+        "surface": "#F5F5F6",
+        "surface-alt": "#F9FBED",
+        "text": "#0A0B0C",
+        "muted": "#6E7536",
+        "accent": "#6E7536",
+        "border": "#8A9344",
+        "primary": "#6E7536",
+        "on-primary": "#FFFFFF",
+        "focus": "#8B9344"
+      },
+      "dark": {
+        "background": "#14161B",
+        "surface": "#212227",
+        "surface-alt": "#292C21",
+        "text": "#C9CACB",
+        "muted": "#E2EAA3",
+        "accent": "#CFDC66",
+        "border": "#D5E078",
+        "primary": "#CFDC66",
+        "on-primary": "#000000",
+        "focus": "#CFDC66"
+      }
+    },
+    {
+      "id": "theme-39",
+      "name": "Petal Berry",
+      "name_ar": "بتلات وتوت",
+      "light": {
+        "background": "#FFF9FB",
+        "surface": "#FAF7F9",
+        "surface-alt": "#FCEEE6",
+        "text": "#26111C",
+        "muted": "#89441D",
+        "accent": "#AB5524",
+        "border": "#C9632A",
+        "primary": "#AB5524",
+        "on-primary": "#FFFFFF",
+        "focus": "#D96B2E"
+      },
+      "dark": {
+        "background": "#261A26",
+        "surface": "#222127",
+        "surface-alt": "#2C1E1A",
+        "text": "#E5D0DC",
+        "muted": "#EFAA83",
+        "accent": "#E47130",
+        "border": "#E78249",
+        "primary": "#E47130",
+        "on-primary": "#000000",
+        "focus": "#E47130"
+      }
+    },
+    {
+      "id": "theme-40",
+      "name": "Tea Bubblegum",
+      "name_ar": "شاي ووردي",
+      "light": {
+        "background": "#F3FCF3",
+        "surface": "#FFF8FA",
+        "surface-alt": "#FFECF2",
+        "text": "#401824",
+        "muted": "#993956",
+        "accent": "#B84467",
+        "border": "#E0547E",
+        "primary": "#B84467",
+        "on-primary": "#FFFFFF",
+        "focus": "#E85682"
+      },
+      "dark": {
+        "background": "#361E2A",
+        "surface": "#1D2324",
+        "surface-alt": "#2F1C27",
+        "text": "#FFD7E3",
+        "muted": "#FF9FBC",
+        "accent": "#FF5F8F",
+        "border": "#FF729C",
+        "primary": "#FF5F8F",
+        "on-primary": "#000000",
+        "focus": "#FF5F8F"
+      }
+    },
+    {
+      "id": "theme-41",
+      "name": "Frost Indigo",
+      "name_ar": "صقيع ونيلي",
+      "light": {
+        "background": "#F8FFFA",
+        "surface": "#F8F4FE",
+        "surface-alt": "#ECE0FC",
+        "text": "#18003A",
+        "muted": "#3B008C",
+        "accent": "#6200EA",
+        "border": "#5600CE",
+        "primary": "#6200EA",
+        "on-primary": "#FFFFFF",
+        "focus": "#6200EA"
+      },
+      "dark": {
+        "background": "#1D0F39",
+        "surface": "#1F2426",
+        "surface-alt": "#1B1032",
+        "text": "#D8BFFA",
+        "muted": "#A56CF3",
+        "accent": "#A66EF3",
+        "border": "#8A41F0",
+        "primary": "#A66EF3",
+        "on-primary": "#000000",
+        "focus": "#8940EF"
+      }
+    },
+    {
+      "id": "theme-42",
+      "name": "Pistachio Beige",
+      "name_ar": "فستق وبيج",
+      "light": {
+        "background": "#F5EFE8",
+        "surface": "#F8F7F4",
+        "surface-alt": "#EDEBE3",
+        "text": "#1A1505",
+        "muted": "#3E330C",
+        "accent": "#685514",
+        "border": "#5C4B12",
+        "primary": "#685514",
+        "on-primary": "#FFFFFF",
+        "focus": "#685514"
+      },
+      "dark": {
+        "background": "#1E1D17",
+        "surface": "#1E1E1F",
+        "surface-alt": "#1B1B17",
+        "text": "#D9D4C4",
+        "muted": "#A49972",
+        "accent": "#928556",
+        "border": "#7A6930",
+        "primary": "#928556",
+        "on-primary": "#000000",
+        "focus": "#79682E"
+      }
+    }
+  ]
+}

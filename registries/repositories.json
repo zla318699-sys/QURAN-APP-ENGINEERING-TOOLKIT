@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "engineering",
+      "purpose": "التخطيط، TDD، فحص النتائج قبل إعلان الإنجاز",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "category": "engineering",
+      "purpose": "مرجع المهارات الهندسية؛ لا يثبت تلقائيًا",
+      "gate": "مرجع سابق؛ يحتاج تحقق",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "engineering",
+      "purpose": "مرجع frontend-design، لا يثبت تلقائيًا",
+      "gate": "مرجع سابق؛ يحتاج تحقق",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "facebook/react",
+      "url": "https://github.com/facebook/react",
+      "category": "engineering",
+      "purpose": "تطبيق واجهة مستخدم تفاعلي",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "category": "engineering",
+      "purpose": "بيئة البناء",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "tailwindlabs/tailwindcss",
+      "url": "https://github.com/tailwindlabs/tailwindcss",
+      "category": "engineering",
+      "purpose": "التصميم، RTL، وربط الخصائص الدلالية",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "motiondivision/motion",
+      "url": "https://github.com/motiondivision/motion",
+      "category": "engineering",
+      "purpose": "حركات 2D فقط؛ تحميل عند الحاجة",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "xyflow/xyflow",
+      "url": "https://github.com/xyflow/xyflow",
+      "category": "engineering",
+      "purpose": "أطلس معرفي اختياري، نصوص وروابط مسطحة",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "shadcn-ui/ui",
+      "url": "https://github.com/shadcn-ui/ui",
+      "category": "engineering",
+      "purpose": "مرجع مكونات قابلة للتخصيص؛ حذف الأيقونات وعدم نسخ واجهات جاهزة",
+      "gate": "مرجع سابق؛ يحتاج تحقق",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "recharts/recharts",
+      "url": "https://github.com/recharts/recharts",
+      "category": "engineering",
+      "purpose": "مخططات تقدم تعليمية دون تقييم الإيمان",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "vite-pwa/vite-plugin-pwa",
+      "url": "https://github.com/vite-pwa/vite-plugin-pwa",
+      "category": "engineering",
+      "purpose": "PWA",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "GoogleChrome/workbox",
+      "url": "https://github.com/GoogleChrome/workbox",
+      "category": "engineering",
+      "purpose": "إدارة التخزين المؤقت المصرح به",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "category": "engineering",
+      "purpose": "الخادم المحلي وواجهات API",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "sqlalchemy/sqlalchemy",
+      "url": "https://github.com/sqlalchemy/sqlalchemy",
+      "category": "engineering",
+      "purpose": "طبقة البيانات",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "sqlalchemy/alembic",
+      "url": "https://github.com/sqlalchemy/alembic",
+      "category": "engineering",
+      "purpose": "ترحيل قاعدة البيانات",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "postgres/postgres",
+      "url": "https://github.com/postgres/postgres",
+      "category": "engineering",
+      "purpose": "قاعدة البيانات",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "pgvector/pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "category": "engineering",
+      "purpose": "استرجاع اختياري للمصادر المصرح بها فقط",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "category": "engineering",
+      "purpose": "اختبارات TypeScript",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "pytest-dev/pytest",
+      "url": "https://github.com/pytest-dev/pytest",
+      "category": "engineering",
+      "purpose": "اختبارات Python",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "category": "engineering",
+      "purpose": "اختبارات الرحلات و42 هوية",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "dequelabs/axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "category": "engineering",
+      "purpose": "الوصول والتباين",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "GoogleChrome/lighthouse",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "category": "engineering",
+      "purpose": "مراجعة الأداء",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "engineering",
+      "purpose": "أتمتة محلية اختيارية فقط؛ عدم إرسال القرآن أو التسجيلات لطرف غير مصرح",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "category": "engineering",
+      "purpose": "فحص الأسرار",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "semgrep/semgrep",
+      "url": "https://github.com/semgrep/semgrep",
+      "category": "engineering",
+      "purpose": "مراجعة أمنية اختيارية",
+      "gate": "دليل تاريخي في ASCEND؛ إعادة الاختبار لازمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "open-spaced-repetition/ts-fsrs",
+      "url": "https://github.com/open-spaced-repetition/ts-fsrs",
+      "category": "specialist",
+      "purpose": "جدولة مراجعة المحفوظ",
+      "gate": "اختبار مع وحدات الآيات والروابط وتداخل المحفوظ؛ توافق Node",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "dexie/Dexie.js",
+      "url": "https://github.com/dexie/Dexie.js",
+      "category": "specialist",
+      "purpose": "تقدم وبيانات المستخدم محليا",
+      "gate": "اختبار المزامنة والحذف وحقوق المحتوى المخزن",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "ggml-org/whisper.cpp",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "category": "specialist",
+      "purpose": "تشغيل ASR محليا كمرشح",
+      "gate": "اختبر RAM والسرعة وتوافق الأوزان المحولة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "SYSTRAN/faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "category": "specialist",
+      "purpose": "بديل تجريبي لمحرك الصوت",
+      "gate": "اختبر محركا واحدا لا الاثنين افتراضيا",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "tarteel-ai/whisper-tiny-ar-quran",
+      "url": "https://huggingface.co/tarteel-ai/whisper-tiny-ar-quran",
+      "category": "specialist",
+      "purpose": "مرشح وزن متخصص للتسميع؛ Apache-2.0 حسب model card",
+      "gate": "ليس إثباتا للتجويد وليس محرك Tarteel التجاري؛ مراجعة بيانات النموذج وقياس أخطاء الحفظ",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "Hetchy/Quranic-Phonemizer",
+      "url": "https://github.com/Hetchy/Quranic-Phonemizer",
+      "category": "specialist",
+      "purpose": "تمثيل صوتي بحثي للقواعد",
+      "gate": "مراجعة ترخيص/نتائج وعرض على متخصص؛ لا يحكم على الصوت بمفرده",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "specialist",
+      "purpose": "قياس وتحليل أداء المتصفح",
+      "gate": "جلسة محلية معزولة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "microsoft/playwright-mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "category": "specialist",
+      "purpose": "MCP لفحص UI",
+      "gate": "تثبيت اختياري ونسخة مثبتة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "quran/api-js",
+      "url": "https://github.com/quran/api-js",
+      "category": "content-source",
+      "purpose": "SDK رسمي JS/TS للمحتوى",
+      "gate": "مرشح؛ استخدم الخادم للأسرار",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "Quran Foundation docs",
+      "url": "https://api-docs.quran.foundation/",
+      "category": "content-source",
+      "purpose": "النص، التفسير، الترجمات، التلاوة",
+      "gate": "حساب وموافقات وشروط وحدود؛ لا تعتمد endpoints القديمة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "quran/qf-api-docs",
+      "url": "https://github.com/quran/qf-api-docs",
+      "category": "content-source",
+      "purpose": "توثيق رسمي",
+      "gate": "مرجع",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "Tanzil",
+      "url": "https://tanzil.net/pub/download/index.php",
+      "category": "content-source",
+      "purpose": "النص القرآني المستقل",
+      "gate": "[شروط النص](https://tanzil.net/docs/Text_License): النص الحرفي بلا تعديل، الإسناد والرابط وإشعار الحقوق",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "Quranic Arabic Corpus",
+      "url": "https://corpus.quran.com/download/",
+      "category": "content-source",
+      "purpose": "صرف ونحو",
+      "gate": "شروط المصدر والإسناد؛ لا تغير المصدر",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "مجمع الملك فهد",
+      "url": "https://qurancomplex.gov.sa/",
+      "category": "content-source",
+      "purpose": "المصاحف وخطوط مصدقة وقراءات",
+      "gate": "تحقق من الإصدار وحقوق الاستخدام من المصدر",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "aliftype/amiri",
+      "url": "https://github.com/aliftype/amiri",
+      "category": "content-source",
+      "purpose": "خط عربي/قرآني مرشح",
+      "gate": "OFL، اختبار تشكيل وعلامات الوقف لكل الآيات",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "quran/quran.com-frontend-next",
+      "url": "https://github.com/quran/quran.com-frontend-next",
+      "category": "content-source",
+      "purpose": "دراسة هندسية فقط",
+      "gate": "صاحب المشروع يرفض نسخ التطبيق؛ لا نسخ كود أو واجهة",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    },
+    {
+      "name": "spa5k/tafsir_api",
+      "url": "https://github.com/spa5k/tafsir_api",
+      "category": "content-source",
+      "purpose": "مرجع ثانوي للفحص",
+      "gate": "لا اعتماد/إعادة توزيع قبل إثبات طبعات وحقوق كل تفسير",
+      "status": "candidate",
+      "installed": false,
+      "version": null
+    }
+  ]
+}

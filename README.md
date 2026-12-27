@@ -1,2 +1,20 @@
 # QURAN-APP-ENGINEERING-TOOLKIT
-Independent engineering toolkit for the Quran application: verified content, memorization, learning, 42 global themes, Arabic RTL and PWA.
+
+أدوات بناء مستقلة لمساعد القرآن: حفظ وتعلم وإتقان وقراءة وتفسير وتدبر وعمل وقصص القرآن وسير السلف.
+
+| السجل | العناصر |
+|---|---:|
+| Repositories / content sources | 42 |
+| Skills | 36 (منها 11 محلية) |
+| Plugins | 8 |
+| MCP / service references | 8 |
+| Global themes | 42 |
+
+## الاستخدام
+- اقرأ AGENTS.md وdocs/CONTENT-GOVERNANCE.md.
+- راجع registries/ قبل اختيار أي أداة؛ لا توجد تبعيات مثبتة.
+- المهارات القرآنية في skills/؛ ملفات تعليمات وليست وظائف تطبيق جاهزة.
+- افتح design-preview/index.html محليًا لاختيار هوية عالمية ووضع إضاءة؛ CSS واحد لكل أجزاء الواجهة.
+- python scripts/verify.py للتحقق من السجلات والمهارات والتوكنز والتباين؛ لا يحتاج تثبيت حزم.
+
+كل هوية تنطبق على التطبيق بأكمله، لا على شاشة منفردة. الاختيارات البصرية من ألوان المراجع، مع أدوار دلالية مشتقة لضمان التباين. لا أيقونات أو 3D. هذا ليس التطبيق النهائي؛ لا نشر ولا تثبيت خارجي ولا محتوى قرآني مضمّن.
